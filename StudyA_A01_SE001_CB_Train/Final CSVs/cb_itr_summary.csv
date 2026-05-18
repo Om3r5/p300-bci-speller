@@ -1,0 +1,5 @@
+variant,mean_char_accuracy,itr_bits_per_min,n_classes,sec_per_char
+pre_llm,0.496429,30.084707,32,4.000000
+char_llm,0.481593,28.803475,32,4.000000
+sentence_llm,0.412546,24.191834,32,4.000000
+word_row,0.496429,41.457769,32,4.000000

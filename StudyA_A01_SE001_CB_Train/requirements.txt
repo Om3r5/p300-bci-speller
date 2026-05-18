@@ -1,0 +1,31 @@
+# CB Speller BCI pipeline runtime dependencies.
+# Pinned to the latest stable majors that were validated with this repo.
+# Loosen the pins only after running Python_Pipeline.py end-to-end and
+# confirming the live Cyton GUI still connects; sklearn / MNE minor
+# upgrades occasionally break pickled artifacts.
+
+# --- Core numerics ---------------------------------------------------------
+numpy>=1.26,<3.0
+scipy>=1.11,<2.0
+
+# --- ML / EEG --------------------------------------------------------------
+# NOTE: upgrading scikit-learn past the minor version used when training a
+# model artifact can invalidate the pickle (Pipeline/LDA internals change).
+# The trainer records sklearn_version; compare on load.
+scikit-learn>=1.3,<2.0
+mne>=1.6,<2.0
+
+# --- Live acquisition (OpenBCI Cyton via BrainFlow) ------------------------
+brainflow>=5.10,<6.0
+
+# --- GUIs -----------------------------------------------------------------
+PyQt6>=6.5,<7.0
+
+# --- Plotting (offline analysis / Python_Pipeline.py) ----------------------
+matplotlib>=3.7,<4.0
+
+# --- Optional: LLM post-processing (cb_llm_*.py) ---------------------------
+# Only required if you use Ollama / OpenAI integration. Both files use the
+# stdlib urllib client, so no extra deps are strictly needed here, but
+# `requests` is handy if you extend the clients.
+# requests>=2.31,<3.0

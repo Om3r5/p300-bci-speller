@@ -1,0 +1,2 @@
+config,n_train_sessions,n_test_sessions,n_subjects,mean_char_accuracy,std_char_accuracy_across_sessions,itr_bits_per_min,sec_per_char,n_classes,wall_s
+c0_minimal,65,65,13,0.5832417582417582,0.3655712627727016,29.330770073825782,4.0,32,521990.9712290764

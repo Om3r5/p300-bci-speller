@@ -1,0 +1,73 @@
+# =============================================================================
+# Python
+# =============================================================================
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+
+# =============================================================================
+# Virtual environments
+# =============================================================================
+venv/
+.venv/
+.venv1/
+env/
+
+# =============================================================================
+# OS / IDE noise
+# =============================================================================
+.DS_Store
+.MATLABDriveTag
+Thumbs.db
+._*
+.idea/
+.vscode/
+
+# =============================================================================
+# CB pipeline — private dissertation apparatus and personal data
+# =============================================================================
+StudyA_A01_SE001_CB_Train/Final CSVs/_dissertation_build/
+StudyA_A01_SE001_CB_Train/Final CSVs/pilot_forms/
+StudyA_A01_SE001_CB_Train/EDF/
+StudyA_A01_SE001_CB_Train/EDF test/
+StudyA_A01_SE001_CB_Train/EDF_Test_ALS/
+StudyA_A01_SE001_CB_Train/pilot_recordings/
+StudyA_A01_SE001_CB_Train/openai_api_key.txt
+StudyA_A01_SE001_CB_Train/*.pkl
+
+# =============================================================================
+# Global — raw EEG and trained models, anywhere in the repo
+# =============================================================================
+*.edf
+*.pkl
+
+# =============================================================================
+# MATLAB build artefacts
+# =============================================================================
+*.asv
+*.slxc
+*.autosave
+slprj/
+*.mexmaci64
+*.mexa64
+
+# =============================================================================
+# Secrets — defensive global
+# =============================================================================
+openai_api_key.txt
+.env
+
+# =============================================================================
+# Third-party MATLAB toolboxes — do NOT redistribute; install separately
+# =============================================================================
+**/biosig/
+StudyA_A01_SE001_CB_Train/MATLAB/biosig/
+
+# Compiled MEX binaries (platform-specific; rebuild on user's machine)
+*.mexw32
+*.mexw64
+*.mexa64
+*.mexmaci64
+*.mexglx
+StudyA_A01_SE001_CB_Train/MATLAB/biosig_installer.m

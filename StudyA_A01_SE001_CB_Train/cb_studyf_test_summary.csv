@@ -1,0 +1,2 @@
+config,n_test_sessions,n_subjects,mean_char_accuracy,std_char_accuracy_across_sessions,itr_bits_per_min_grand_mean,itr_bits_per_min_per_session_avg,sec_per_char,n_classes
+c0_minimal,18,3,0.38240740740740736,0.35362142446029415,15.635898542734108,22.3068233918704,4.0,36
